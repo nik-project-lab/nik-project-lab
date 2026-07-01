@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Nik Project Lab
 
-<!--
-**nik-project-lab/nik-project-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and experiment with digital projects, websites, and software ideas.
 
-Here are some ideas to get you started:
+This GitHub account is used for business-related projects, learning, testing, and building useful digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I work on
+
+* 🌐 Websites and landing pages
+* 🛠️ Digital tools
+* 💻 Software experiments
+* ⚡ Automation and productivity ideas
+
+## 🧠 Current focus
+
+I am currently improving my skills in modern web development, GitHub, deployment, programing...
+
+My goal is to create clean, practical, and useful digital projects that can help real people and businesses.
